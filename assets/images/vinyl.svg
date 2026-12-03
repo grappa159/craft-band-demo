@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 720">
+  <defs>
+    <radialGradient id="record">
+      <stop stop-color="#31251f"/><stop offset=".4" stop-color="#201c1a"/>
+      <stop offset=".76" stop-color="#151615"/><stop offset=".98" stop-color="#211c19"/><stop offset="1" stop-color="#5a4030"/>
+    </radialGradient>
+    <linearGradient id="shine" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#f7c08a" stop-opacity="0"/><stop offset=".29" stop-color="#ffbc81" stop-opacity=".55"/>
+      <stop offset=".50" stop-color="#f9b17b" stop-opacity="0"/><stop offset=".71" stop-color="#c88155" stop-opacity=".29"/>
+      <stop offset="1" stop-color="#c8845c" stop-opacity=".06"/>
+    </linearGradient>
+    <linearGradient id="label" x2="1" y2="1">
+      <stop stop-color="#e7ae6a"/><stop offset=".67" stop-color="#be7546"/><stop offset="1" stop-color="#9f5835"/>
+    </linearGradient>
+    <pattern id="lines" width="6" height="6" patternUnits="userSpaceOnUse"><path d="M0 .5h6" stroke="#230f08" stroke-opacity=".21"/></pattern>
+    <clipPath id="disc"><circle r="340"/></clipPath>
+  </defs>
+  <g transform="translate(360 360)">
+    <circle r="341" fill="url(#record)" stroke="#120e0c" stroke-width="2"/>
+    <g fill="none" stroke-width=".92">
+      <circle r="113.00" stroke="#94694e" opacity="0.27"/>
+      <circle r="116.43" stroke="#e9b179" opacity="0.14"/>
+      <circle r="119.86" stroke="#a27c61" opacity="0.4"/>
+      <circle r="123.29" stroke="#c9a487" opacity="0.19"/>
+      <circle r="126.72" stroke="#714b36" opacity="0.52"/>
+      <circle r="130.15" stroke="#ddbc96" opacity="0.33"/>
+      <circle r="133.58" stroke="#94694e" opacity="0.27"/>
+      <circle r="137.01" stroke="#e9b179" opacity="0.14"/>
+      <circle r="140.44" stroke="#a27c61" opacity="0.4"/>
+      <circle r="143.87" stroke="#c9a487" opacity="0.19"/>
+      <circle r="147.30" stroke="#714b36" opacity="0.52"/>
+      <circle r="150.73" stroke="#ddbc96" opacity="0.33"/>
+      <circle r="154.16" stroke="#94694e" opacity="0.27"/>
+      <circle r="157.59" stroke="#e9b179" opacity="0.14"/>
+      <circle r="161.02" stroke="#a27c61" opacity="0.4"/>
+      <circle r="164.45" stroke="#c9a487" opacity="0.19"/>
+      <circle r="167.88" stroke="#714b36" opacity="0.52"/>
+      <circle r="171.31" stroke="#ddbc96" opacity="0.33"/>
+      <circle r="174.74" stroke="#94694e" opacity="0.27"/>
+      <circle r="178.17" stroke="#e9b179" opacity="0.14"/>
+      <circle r="181.60" stroke="#a27c61" opacity="0.4"/>
+      <circle r="185.03" stroke="#c9a487" opacity="0.19"/>
+      <circle r="188.46" stroke="#714b36" opacity="0.52"/>
+      <circle r="191.89" stroke="#ddbc96" opacity="0.33"/>
+      <circle r="195.32" stroke="#94694e" opacity="0.27"/>
+      <circle r="198.75" stroke="#e9b179" opacity="0.14"/>
+      <circle r="202.18" stroke="#a27c61" opacity="0.4"/>
+      <circle r="205.61" stroke="#c9a487" opacity="0.19"/>
+      <circle r="209.04" stroke="#714b36" opacity="0.52"/>
+      <circle r="212.47" stroke="#ddbc96" opacity="0.33"/>
+      <circle r="215.90" stroke="#94694e" opacity="0.27"/>
+      <circle r="219.33" stroke="#e9b179" opacity="0.14"/>
+      <circle r="222.76" stroke="#a27c61" opacity="0.4"/>
+      <circle r="226.19" stroke="#c9a487" opacity="0.19"/>
+      <circle r="229.62" stroke="#714b36" opacity="0.52"/>
+      <circle r="233.05" stroke="#ddbc96" opacity="0.33"/>
+      <circle r="236.48" stroke="#94694e" opacity="0.27"/>
+      <circle r="239.91" stroke="#e9b179" opacity="0.14"/>
+      <circle r="243.34" stroke="#a27c61" opacity="0.4"/>
+      <circle r="246.77" stroke="#c9a487" opacity="0.19"/>
+      <circle r="250.20" stroke="#714b36" opacity="0.52"/>
+      <circle r="253.63" stroke="#ddbc96" opacity="0.33"/>
+      <circle r="257.06" stroke="#94694e" opacity="0.27"/>
+      <circle r="260.49" stroke="#e9b179" opacity="0.14"/>
+      <circle r="263.92" stroke="#a27c61" opacity="0.4"/>
+      <circle r="267.35" stroke="#c9a487" opacity="0.19"/>
+      <circle r="270.78" stroke="#714b36" opacity="0.52"/>
+      <circle r="274.21" stroke="#ddbc96" opacity="0.33"/>
+      <circle r="277.64" stroke="#94694e" opacity="0.27"/>
+      <circle r="281.07" stroke="#e9b179" opacity="0.14"/>
+      <circle r="284.50" stroke="#a27c61" opacity="0.4"/>
+      <circle r="287.93" stroke="#c9a487" opacity="0.19"/>
+      <circle r="291.36" stroke="#714b36" opacity="0.52"/>
+      <circle r="294.79" stroke="#ddbc96" opacity="0.33"/>
+      <circle r="298.22" stroke="#94694e" opacity="0.27"/>
+      <circle r="301.65" stroke="#e9b179" opacity="0.14"/>
+      <circle r="305.08" stroke="#a27c61" opacity="0.4"/>
+      <circle r="308.51" stroke="#c9a487" opacity="0.19"/>
+      <circle r="311.94" stroke="#714b36" opacity="0.52"/>
+      <circle r="315.37" stroke="#ddbc96" opacity="0.33"/>
+      <circle r="318.80" stroke="#94694e" opacity="0.27"/>
+      <circle r="322.23" stroke="#e9b179" opacity="0.14"/>
+      <circle r="325.66" stroke="#a27c61" opacity="0.4"/>
+      <circle r="329.09" stroke="#c9a487" opacity="0.19"/>
+    </g>
+    <g clip-path="url(#disc)" fill="url(#shine)">
+      <path d="M0 0-363-202-315-82-370 61ZM0 0l383-6-44 97-40 106Z"/>
+      <path d="M0 0-56-420 18-360l123 24ZM0 0l94 360-112 14-50-34Z" opacity=".55"/>
+    </g>
+    <circle r="337" stroke="#f5cda6" opacity=".34" fill="none"/>
+    <circle r="327" stroke="#130d09" fill="none" stroke-width="2"/>
+    <circle r="107" fill="#171414" stroke="#c28d63" stroke-width="1.25"/>
+    <circle r="99" fill="url(#label)"/>
+    <circle r="99" fill="url(#lines)"/>
+    <circle r="89" fill="none" stroke="#40261b" stroke-opacity=".8" stroke-width=".75"/>
+    <path d="M-78-40h156m-59 94h38m-19-20v6m-7-10v14m14-14v14m-21-10v6m28-6v6" stroke="#352016" fill="none" stroke-width="1.7"/>
+    <text y="-15" text-anchor="middle" fill="#251912" font-family="Impact, sans-serif" font-weight="700" font-size="21" letter-spacing="2">CRAFT BAND</text>
+    <text y="23" text-anchor="middle" fill="#251912" font-family="monospace" font-size="12" letter-spacing="3.3">LIVE MUSIC</text>
+    <circle r="6.2" fill="#201914" stroke="#eec093" stroke-width="1"/>
+  </g>
+</svg>

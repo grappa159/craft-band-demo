@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 780 900">
+  <defs>
+    <linearGradient id="metal" x2=".95" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#aa704b"/><stop offset=".27" stop-color="#8f4e2c"/>
+      <stop offset=".72" stop-color="#513222"/><stop offset="1" stop-color="#312219"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".2" cy=".14" r=".74">
+      <stop stop-color="#f0bb78" stop-opacity=".48"/><stop offset="1" stop-color="#a35e3a" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="38" height="38" patternUnits="userSpaceOnUse"><path d="M38 0H0v38" fill="none" stroke="#ebba86" stroke-opacity=".22"/></pattern>
+    <pattern id="brush" width="4" height="4" patternUnits="userSpaceOnUse"><path d="M0 .5h4" stroke="#2b1812" stroke-opacity=".25"/></pattern>
+    <pattern id="grain" width="31" height="27" patternUnits="userSpaceOnUse"><path d="M3 5h1m8 4h1m2 12h1m13-4h1m-15-16h2m4 8h1m1 17h1M5 24h1m3-9h2m6 11h1m9-22h1" fill="none" stroke="#f9d1a2" stroke-width=".6" opacity=".24"/></pattern>
+  </defs>
+  <path fill="url(#metal)" d="M0 0h780v900H0z"/>
+  <path fill="url(#glow)" d="M0 0h780v900H0z"/>
+  <path fill="url(#brush)" d="M0 0h780v900H0z"/>
+  <path fill="url(#grid)" d="M26 26h728v848H26z"/>
+  <path d="M27 27h726v846H27zM41 41h698v818H41zM40 118l78-78m622 740-78 78M41 782l77 77m621-741-78-77" stroke="#f4c18b" stroke-opacity=".34" fill="none"/>
+  <path d="M40 91V40h51m598 0h51v51m0 718v51h-51m-598 0H40v-51" stroke="#f2bc86" stroke-width="2" fill="none"/>
+  <path fill="url(#grain)" d="M0 0h780v900H0z" />
+  <path d="M0 887h780" stroke="#cea671" stroke-opacity=".44"/>
+</svg>
